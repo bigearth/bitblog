@@ -6,9 +6,18 @@
 {% seo %}
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#1f8dd6">
+    <meta name="msapplication-TileColor" content="#1f8dd6">
+    <meta name="msapplication-TileImage" content="{{ '/assets/ms-icon-144x144.png' | relative_url }}">
+    <meta name="msapplication-config" content="{{ '/assets/browserconfig.xml' | relative_url }}">
     <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700' rel='stylesheet' type='text/css'>
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <link rel='icon' type='image/png' href="{{ '/assets/favicon.png' | relative_url }}" sizes='32x32'>
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/apple-icon-180x180.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/android-icon-192x192.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="96x96" href="{{ '/assets/favicon-96x96.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32x32.png' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/favicon-16x16.png' | relative_url }}">
+    <link rel="shortcut icon" href="{{ '/assets/favicon.ico' | relative_url }}">
+    <link rel="manifest" href="{{ '/assets/manifest.json' | relative_url }}">
 
   </head>
   <body>

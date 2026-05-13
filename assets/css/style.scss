@@ -13,6 +13,25 @@
   }
 }
 
+.language-nav {
+  margin: 0 0 16px;
+
+  a,
+  span {
+    display: inline-block;
+    margin: 0 4px 8px;
+    padding: 4px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 4px;
+    color: #ffffff;
+  }
+
+  .active-language {
+    background: #ffffff;
+    color: #1f8dd6;
+  }
+}
+
 .main-content h2 {
   color: #1f8dd6;
 }

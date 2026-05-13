@@ -2,6 +2,7 @@
 layout: default
 title: About
 permalink: /about/
+lang: en
 ---
 
 This is the BITBOX blog. Here you'll find updates on the BITBOX development platform as well as thoughts on developments in the Bitcoin Cash ecosystem.

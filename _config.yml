@@ -21,6 +21,16 @@ baseurl: "/bitblog" # the subpath of your site, e.g. /blog
 url: "https://bigearth.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: clone_earth
 github_username:  bigearth
+default_lang: en
+languages:
+  en:
+    label: English
+    home: /
+    about: /about/
+  es:
+    label: Espanol
+    home: /es/
+    about: /es/about/
 
 # Build settings
 markdown: kramdown

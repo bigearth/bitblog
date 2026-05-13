@@ -1,11 +1,18 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+{% assign page_lang = page.lang | default: site.default_lang %}
+{% assign strings = site.data.i18n[page_lang] | default: site.data.i18n[site.default_lang] %}
+<html lang="{{ page_lang }}">
   <head>
     <meta charset="UTF-8">
 
 {% seo %}
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#1f8dd6">
+    {% for language in site.languages %}
+      {% assign language_code = language[0] %}
+      {% assign language_config = language[1] %}
+    <link rel="alternate" hreflang="{{ language_code }}" href="{{ language_config.home | absolute_url }}">
+    {% endfor %}
     <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700' rel='stylesheet' type='text/css'>
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <link rel='icon' type='image/png' href="{{ '/assets/favicon.png' | relative_url }}" sizes='32x32'>
@@ -14,9 +21,10 @@
   <body>
     <section class="page-header">
       <h1 class="project-name"><a href='/bitblog/'>{{ site.title | default: site.github.repository_name }}</a></h1>
-      <h2 class="project-tagline">{{ site.description | default: site.github.project_tagline }}</h2>
+      <h2 class="project-tagline">{{ strings.tagline | default: site.description }}</h2>
+      {% include language-nav.html %}
       <button>
-        <a href="https://www.bitbox.earth">Learn BITBOX</a>
+        <a href="https://www.bitbox.earth">{{ strings.learn_bitbox | default: "Learn BITBOX" }}</a>
       </button>
     </section>
 

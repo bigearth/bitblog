@@ -1,0 +1,11 @@
+<nav class="language-nav" aria-label="{{ strings.language_label | default: 'Language' }}">
+  {% for language in site.languages %}
+    {% assign language_code = language[0] %}
+    {% assign language_config = language[1] %}
+    {% if language_code == page_lang %}
+      <span class="active-language">{{ language_config.label }}</span>
+    {% else %}
+      <a href="{{ language_config.home | relative_url }}">{{ language_config.label }}</a>
+    {% endif %}
+  {% endfor %}
+</nav>
